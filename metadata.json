@@ -1,0 +1,6 @@
+{
+  "name": "Т-26 Полигон — 2D Танковый Экшен",
+  "description": "Многопользовательский 2D танковый экшен с модульной системой повреждений, рентгеном, ангаром, прокачкой Т-26 и сохранением в SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
